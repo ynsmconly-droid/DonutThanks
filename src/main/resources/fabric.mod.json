@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutthanks",
+  "version": "1.0.0",
+  "name": "Donut Thanks",
+  "description": "Thanks people who pay you and celebrates with screen effects.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.donutthanks.DonutThanks"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
